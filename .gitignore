@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Advent of Code - answers / inputs are personal, don't commit real inputs if you prefer
+# Uncomment below to ignore puzzle inputs:
+# */input.txt
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
