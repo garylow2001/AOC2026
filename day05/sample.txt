@@ -1,1 +1,1 @@
-<paste the example input from the problem description here>
+[9] [*9] [/2] [1->9] [oct] [bksp]
